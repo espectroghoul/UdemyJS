@@ -1,0 +1,14 @@
+body {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background: #22242a;
+    color: white;
+}
+
+.conteudoPrincipal {
+    background: #424550;
+    border-radius: 15px;
+    padding: 10px;
+    width: 80%;
+}

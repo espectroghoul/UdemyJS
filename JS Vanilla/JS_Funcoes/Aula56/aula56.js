@@ -4,7 +4,7 @@
 //com this o getter e o setter acessam o atributo nome e sobrenome e sem ele é acessado o parametro nome e sobrenome
 function criaPessoa(nome, sobrenome, a, p) {
     return {
-        nome, 
+        nome,
         sobrenome,
         get nomeCompleto(){// por não settar nenhum valor isso pode ser um getter
             return `${this.nome} ${this.sobrenome}`;
